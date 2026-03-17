@@ -140,13 +140,10 @@ export function GiftReveal({ players, gifts, onRestart, onBack }: Props) {
                   style={{ background: PLAYER_COLORS[i] }}
                 />
                 <span
-                  className="text-xs font-black"
+                  className="text-2xl font-black"
                   style={{ color: PLAYER_COLORS[i] }}
                 >
                   {player.name}
-                </span>
-                <span className="text-xs font-bold text-purple-400">
-                  · {player.score}점
                 </span>
               </div>
             </div>
@@ -172,7 +169,7 @@ export function GiftReveal({ players, gifts, onRestart, onBack }: Props) {
             boxShadow: "0 4px 14px rgba(167,139,250,0.3)",
           }}
         >
-          다시 하기 🔄
+          다시 하기
         </button>
         <button
           onClick={onBack}
